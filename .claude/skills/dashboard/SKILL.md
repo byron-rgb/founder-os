@@ -111,7 +111,9 @@ Then: "Anything to add, move or drop?" Change it until they say it's right. Keep
 
 ## 4. Put it in their Claude
 
-Publish `dashboard/my-dashboard.html` with the Artifact tool. Declare only the tools it reads: `capabilities: {mcp: {servers: [{server: "<name>", tools: ["<tool>", ...]}, ...]}}`, plus `db` and `user` when it saves data (see **Saved in the dashboard**). Icon: `chart`. Open it for them.
+Publish `dashboard/my-dashboard.html` with the Artifact tool. Declare only the tools it reads: `capabilities: {mcp: {servers: [{server: "<name>", tools: ["<tool>", ...]}, ...]}}`, plus `db` and `user` when it saves data (see **Saved in the dashboard**), plus `desktop: {}` so it can be installed as an app. Icon: `chart`. Open it for them.
+
+**Install as an app.** Load the `artifact-capabilities` skill and read `desktop.d.ts` first. Add one small **Install app** button in the header: show it only when `const desktop = await claude.use("desktop")` is not null and `await desktop.install.state()` is `"available"`; on click call `desktop.install.request()`. Use no other desktop powers (no files, commands, shortcuts or menu bar). After the tool check below, say: "Click **Install app** at the top. It goes on your computer with its own icon." If the button doesn't show (older Claude app, or opened in a browser), skip it; the dashboard still works in Claude.
 
 On first open Claude asks them to allow each tool once. Then go through every page with them: numbers look right, nothing says it couldn't load. Fix an adapter if a block is empty or wrong, publish again with the same file.
 

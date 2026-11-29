@@ -32,6 +32,7 @@ You own every file. Change anything by asking.
 2. Answer Claude's questions: what to track, and which tools you use (CRM, Xero, Airtable). Claude connects them.
 3. No CRM for client details? The dashboard keeps them for you, private.
 4. Claude builds a private dashboard in your Claude account: one page per section (Finance, Sales, Marketing and the rest), live from your Level 2 tools. It only reads.
+5. Click **Install app**. It sits on your computer like any other app.
 
 **Your website and landing pages** (`site/`)
 1. Say **build my website**.
