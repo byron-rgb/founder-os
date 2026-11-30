@@ -52,7 +52,8 @@ Do this before any interview questions. The aim: they confirm, instead of typing
 2. Read each link you're given (home, about, services or pricing, team, reviews, contact). Note facts and the exact phrases they use.
 3. Say: "Got any files that describe the business? Price lists, brochures, proposals, SOPs, onboarding docs, a brand guide, old emails you're proud of. Drag them into the `Drop files here` folder, or paste them straight into this chat."
 4. Sort everything using `references/drop-files.md`.
-5. Give a 4 to 6 line summary of what you learnt, then: "I'll use this to skip questions. Correct me as we go."
+5. Ask once: "Use ChatGPT? Ask it **what do you know about my business?** and paste the answer here. It saves you questions." Sort what they paste like a dropped file; it's their words, so keep it, but mark anything unsure `[CHECK]`.
+6. Give a 4 to 6 line summary of what you learnt, then: "I'll use this to skip questions. Correct me as we go."
 
 Update `_Setup Progress.md`.
 
