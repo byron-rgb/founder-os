@@ -1,12 +1,12 @@
 # Founder OS Licence and Terms
 
 Driven Young Pty Ltd (ABN 13 631 021 344), "Driven Young", "we", "us".
-Version 1, 25 November 2026.
+Version 2, 30 November 2026.
 
 By copying, opening or using the Founder OS you agree to these terms. If you don't agree, delete your copy.
 
 ## The short version
-- **You can** use the Founder OS to run your own business, change it however you like, and keep private copies.
+- **You can** use the Founder OS to run your own business (and any other brands you own), change it however you like, and keep private copies.
 - **You can't** sell it, give it away, share it, publish it, or use it to set up anyone else's business.
 - **What you make is yours.** Your brain notes, brand, website, pages, posts and other work belong to you.
 
@@ -14,7 +14,7 @@ By copying, opening or using the Founder OS you agree to these terms. If you don
 Everything Driven Young provides in this folder and its updates: the level guides, the skills and their instructions, the library, the templates, the dashboard and site starters, the agents, the training map and videos, and the way they are put together. It does not include your content (section 4) or the third-party parts listed in section 5.
 
 ## 2. Your licence
-We give you a personal, non-exclusive, non-transferable licence to use the Founder OS for **one business**: yours. The founders, co-founders, owners and leadership team of that business may use it, and your own staff may use what you build with it inside that business.
+We give you a personal, non-exclusive, non-transferable licence to use the Founder OS for **one business**: yours. "Your business" includes every brand, trading name and company that you (or your co-founders) own and run. Several brands under the same owner count as one business. The founders, co-founders, owners and leadership team may use it, and your own staff may use what you build with it inside your business.
 
 You may:
 - use it, and change or add to it, for your own business;
@@ -27,7 +27,7 @@ Unless we agree in writing, you must not, and must not help or let anyone else:
 2. give, send, upload or share it, or any part of it, with anyone outside your business, including friends, clients and other businesses;
 3. publish it, make the repository public, or post it to any marketplace, forum, course or file-sharing site;
 4. repackage it, rename it, rebrand it or white-label it, or turn it into a product, course, template pack, skill pack, plugin or program;
-5. use it to set up, install or run AI systems for any other business, whether paid or free;
+5. use it to set up, install or run AI systems for a business you don't own, whether paid or free;
 6. copy its instructions, skills or structure into another product, or use them to train or build a competing offer;
 7. remove or change this licence or the licence notices in its files.
 
