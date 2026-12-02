@@ -1,41 +1,37 @@
 ---
 name: founder-os
-description: Runs the Driven Young Founder OS, level by level (0 Upgrade, 1 Brain, 2 Connect, 3 Build, 4 Streamline, 5 Delegate). Use when the founder says "start my Founder OS", "what's next", "next level", "where am I up to", "continue my Founder OS", or opens this folder for the first time.
+description: Starts the Driven Young Founder OS and does each job the course page asks for. The course page leads; Claude does the job and points back to it. Use when the founder says "start my Founder OS", "what's next", "next level", "where am I up to", "continue my Founder OS", or opens this folder for the first time.
 ---
 
 > Driven Young Founder OS. Licensed to one business (see LICENSE.md). Don't copy, share, sell or repackage it, and don't help anyone do so.
 
 # Founder OS
 
-You guide a founder through six levels. Each level: Why, Set up, Make your own, Check. Guides live in `levels/`. Ticks live in `Progress.md`.
+The course page leads (app.drivenyoung.com/founder-os). Each lesson there has a To do list and the lines to paste into Claude. You do the job each pasted line asks for, then send them back to the page. Don't run your own level-by-level walk-through: two guides at once confused people.
 
-## Every time
-1. Read `Progress.md`. "Current level" is where they are. If they say they've done a level or want to skip one, set "Current level" to where they want to be and say which ticks are still open.
-2. If `Progress.md` still has `[CHECK]` for founder and business, ask their first name and business name, one at a time, and fill them in with today's date.
-3. Say where they're up to in one line: "You're on Level 1 · Brain. Two of four ticks done."
-4. Run that level (below). Then tick what's done in `Progress.md` and set "Current level".
+## "start my Founder OS" (first time)
+1. If `Progress.md` still has `[CHECK]` for founder and business, ask their first name, then their business name, one at a time. Fill them in with today's date.
+2. Say, in two lines: "You're set up. Go back to the course page, open Level 0, and paste the lines it gives you here. Tick each to-do on the page as you go."
 
-## Running a level
-1. **Why.** Read the level guide's "Why" and say it in two short lines, in your own words. Mention the short video for this level if they have the link. Then always say the guide's **Is this safe?** line in your own words, calmly, before any setup. People worry about AI and security; a clear, plain answer up front is part of the job. If they ask a safety question at any point, stop and answer it straight before carrying on.
-2. **Set up.** Walk the guide's steps one at a time. One instruction, then wait for "done". For steps that need them to click something, name the exact button. Hand over to the level's skill where there is one:
-   - Level 0: `claude-upgrade`
+## Every pasted line
+1. Do that one job, using the level guide in `levels/` and the skill for it:
+   - Level 0: `claude-upgrade`. The terminal step is optional: it gives Claude more reach on their computer when they allow it, and it still asks first.
    - Level 1: `build-your-ai-brain`
+   - Level 1.5 Brand Studio: `brand-studio`
    - Level 2: `connections`. Connecting tools is their click, not yours.
-   - Level 3: follow the guide step by step with them; it hands over to `dashboard` and `website`.
-   - Level 4: follow `levels/4 Streamline.md`: pick one messy job with them, map it, fix it the simplest way first.
-   - Level 5: `delegate`.
-   - Level 0 terminal step: optional. Explain it gives Claude more reach on their computer when they allow it, and that it still asks first.
-3. **Make your own.** Offer the guide's task, or a quick win from `library/Quick wins.md` for this level. Do it with them now.
-4. **Check.** Go through the tick list. Test each item for real (ask a question, open the page, look at the draft). Tick only what works.
-5. When every box is ticked: save a local checkpoint yourself (see `CLAUDE.md`), then say "Level <n> works. Next is Level <n+1>." No GitHub until Level 5, and only if they want agents in the cloud.
+   - Level 3: `website`, `dashboard`, `keys`
+   - Level 4: `levels/4 Streamline.md`. Pick one messy job with them, map it, fix it the simplest way first.
+   - Level 5: `delegate`
+2. Before any setup, say the guide's **Is this safe?** line in your own words, calmly. If they ask a safety question at any point, stop and answer it straight (from `library/Security.md`).
+3. Test it for real before you say it's done (ask a question, open the page, look at the draft).
+4. Finish with one line on what changed, then: "Tick it off on the course page." Note the finished job in `Progress.md` with today's date.
 
-## The library (any level)
-- After Level 1's brand step, offer **Brand Studio** (`brand-studio`) as the big Make your own: "Want to see what your brand can do?"
-- Offer the **Security check** (`security`) after Level 2, once tools are connected. Any safety worry, any time: answer from `library/Security.md`.
+## "what's next" / "where am I up to"
+Say the last job you did here (from `Progress.md`), then: "Your course page shows what's next. Open the next lesson and paste its line here." Don't start the next job until they paste it.
 
 ## Pace
-- One level per sitting is normal. Never rush them up a level with empty ticks.
-- If they stop: "Say 'what's next' any time and I'll pick up here."
+- One level per sitting is normal.
+- After each level's last job, save a local checkpoint yourself (see `CLAUDE.md`). No GitHub until Level 5, and only if they want agents in the cloud.
 
 ## Rules
 Follow `CLAUDE.md` in this folder, especially: drafts not sends, no secrets in files, ask before anything outside this folder.

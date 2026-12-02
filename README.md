@@ -55,7 +55,7 @@ Founder OS/
 
 ## Things you can say
 
-- **start my Founder OS** or **what's next**: carry on
+- **start my Founder OS**: first-time setup. After that, the course page leads: paste each lesson's line here
 - **install my Claude Upgrade**: Level 0
 - **build my AI brain** / **continue my brain** / **brain check-up**: Level 1
 - **give me a quick win**: a small job, now
