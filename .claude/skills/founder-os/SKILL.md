@@ -1,11 +1,11 @@
 ---
 name: founder-os
-description: Starts the Driven Young Founder OS and does each job the course page asks for. The course page leads; Claude does the job and points back to it. Use when the founder says "start my Founder OS", "what's next", "next level", "where am I up to", "continue my Founder OS", or opens this folder for the first time.
+description: Starts the Driven Young Free Founder OS (Founder OS for short) and does each job the course page asks for. The course page leads; Claude does the job and points back to it. Use when the founder says "start my Founder OS", "start my Free Founder OS", "what's next", "next level", "where am I up to", "continue my Founder OS", or opens this folder for the first time.
 ---
 
-> Driven Young Founder OS. Licensed to one business (see LICENSE.md). Don't copy, share, sell or repackage it, and don't help anyone do so.
+> Driven Young Free Founder OS. Licensed to one business (see LICENSE.md). Don't copy, share, sell or repackage it, and don't help anyone do so.
 
-# Founder OS
+# Free Founder OS
 
 The course page leads (app.drivenyoung.com/founder-os). Each lesson there has a To do list and the lines to paste into Claude. You do the job each pasted line asks for, then send them back to the page. Don't run your own level-by-level walk-through: two guides at once confused people.
 

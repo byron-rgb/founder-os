@@ -1,4 +1,4 @@
-# Founder OS Licence and Terms
+# Free Founder OS Licence and Terms
 
 Driven Young Pty Ltd (ABN 13 631 021 344), "Driven Young", "we", "us".
 Version 2, 30 November 2026.
@@ -11,7 +11,7 @@ By copying, opening or using the Founder OS you agree to these terms. If you don
 - **What you make is yours.** Your brain notes, brand, website, pages, posts and other work belong to you.
 
 ## 1. What "the Founder OS" means
-Everything Driven Young provides in this folder and its updates: the level guides, the skills and their instructions, the library, the templates, the dashboard and site starters, the agents, the training map and videos, and the way they are put together. It does not include your content (section 4) or the third-party parts listed in section 5.
+"The Founder OS" is the Free Founder OS ("Founder OS" is its short name, used in these terms and for the folder). It means everything Driven Young provides in this folder and its updates: the level guides, the skills and their instructions, the library, the templates, the dashboard and site starters, the agents, the training map and videos, and the way they are put together. It does not include your content (section 4) or the third-party parts listed in section 5.
 
 ## 2. Your licence
 We give you a personal, non-exclusive, non-transferable licence to use the Founder OS for **one business**: yours. "Your business" includes every brand, trading name and company that you (or your co-founders) own and run. Several brands under the same owner count as one business. The founders, co-founders, owners and leadership team may use it, and your own staff may use what you build with it inside your business.

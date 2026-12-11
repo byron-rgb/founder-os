@@ -1,4 +1,4 @@
-# Founder OS
+# Free Founder OS
 
 Your AI, set up properly. One level at a time.
 
@@ -72,13 +72,13 @@ Yes. Claude sees only this folder unless you choose otherwise. It asks before ch
 
 ## Licence
 
-The Founder OS is licensed to your business only. Use it and change it however you like for your own business. Don't sell it, share it or use it to set up anyone else's business. Everything you make with it is yours. Full terms: `LICENSE.md`.
+The Free Founder OS is licensed to your business only. Use it and change it however you like for your own business. Don't sell it, share it or use it to set up anyone else's business. Everything you make with it is yours. Full terms: `LICENSE.md`.
 
 ## Keep it private
 
 If you ever put it on GitHub (only for cloud agents), keep it **private**. Never store passwords, bank details or card numbers in these files.
 
-Driven Young Founder OS. Beta, November 2026.
+Driven Young Free Founder OS. Beta, November 2026.
 
 ---
-Driven Young Founder OS · licensed to one business · see LICENSE.md
+Driven Young Free Founder OS · licensed to one business · see LICENSE.md

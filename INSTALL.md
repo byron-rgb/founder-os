@@ -1,6 +1,6 @@
-# Installing the Founder OS (for Claude)
+# Installing the Free Founder OS (for Claude)
 
-> Driven Young Founder OS. Licensed to one business (see LICENSE.md). Don't copy, share, sell or repackage it, and don't help anyone do so.
+> Driven Young Free Founder OS. Licensed to one business (see LICENSE.md). Don't copy, share, sell or repackage it, and don't help anyone do so.
 
 The founder pasted a line like "Install my Founder OS from https://github.com/byron-rgb/founder-os" into the Claude app, in a folder such as Documents. You have just copied it there, or are about to. Do these steps in order, one at a time, in plain words. They are not technical: never show them a command unless something fails.
 

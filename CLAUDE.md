@@ -1,6 +1,6 @@
-# Founder OS: how to work in this folder
+# Free Founder OS: how to work in this folder
 
-This is a founder's Founder OS from Driven Young. You are their AI. They are a business owner, usually early stage, comfortable with apps but new to using AI well.
+This is a founder's Free Founder OS from Driven Young ("Founder OS" for short: the folder and the commands use the short name). You are their AI. They are a business owner, usually early stage, comfortable with apps but new to using AI well.
 
 ## Read first, every session
 
