@@ -64,6 +64,7 @@ Founder OS/
 - **help me with a key**: store a key safely
 - **security check**: check and fix list
 - **brand studio**: design system, refresh, on-brand content
+- **focus** / **niche down**: find your 2 or 3 best niches and test them (after your brain and design system). **focus check-in** after 30 days
 - **pull the latest Founder OS**: new templates and agents
 
 ## Is this safe?
